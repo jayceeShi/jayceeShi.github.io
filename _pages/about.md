@@ -10,14 +10,16 @@ I received my bachelor's degree from the School of Electronic Engineering and Co
 
 I’m interested in a wide range of problems in embodied AI. I’ve followed research on semantic mapping and scene graphs for a long time, and recently I am trying to deepen my understanding of robot navigation and mobile manipulation (also real2sim2real topics) ^ ^.
 
-> 实验室接收大三年级本科生（大二至大三暑假或大三学期中）提前进组科研，感兴趣同学请选修智科院机器人系列课程（机器人导论、机器人进阶、强化学习）并与我联系。更低年级学生暂没有充足人力培养，推荐先选修相关课程（可以邮件找我咨询）。
+> Update 2026.12: I have no remaining openings for new students this year.
+>
+>实验室接收大三年级本科生（大二至大三暑假或大三学期中）提前进组科研，感兴趣同学请选修智科院机器人系列课程（机器人导论、机器人进阶、强化学习）并与我联系。更低年级学生暂没有充足人力培养，推荐先选修相关课程（可以邮件找我咨询）。
 
 
 ## Recent News
 
 <div class="news-box">
   <ul>
-    <li><strong>2026.06</strong> One accepted by RA-L, one paper accepted by DAI 2026.</li>
+    <li><strong>2026.12</strong> One accepted by RA-L, one paper accepted by DAI 2026.</li>
     <li><strong>2026.06</strong> V-Dreamer received the Best Paper Award at the ICRA 2026 Workshop on Generative Digital Twins for Real2Sim and Sim2Real Transfer.</li>
     <li><strong>2026.06</strong> INHerit-SG was selected as a Best Presentation Finalist at the ICRA 2026 Workshop on Robots Meet Prior Maps.</li>
     <li><strong>2026.02</strong> 1+1 paper accepted by CVPR.</li>
