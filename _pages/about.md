@@ -10,7 +10,7 @@ I received my bachelor's degree from the School of Electronic Engineering and Co
 
 I’m interested in a wide range of problems in embodied AI. I’ve followed research on semantic mapping and scene graphs for a long time, and recently I am trying to deepen my understanding of robot navigation and mobile manipulation (also real2sim2real topics) ^ ^.
 
-> Update 2026.12: I have no remaining openings for new students this year.
+> Update 2026.12: I have no remaining openings for new master or Phd students this year. 本年度没有硕博招生名额了（2027入学）。
 >
 >实验室接收大三年级本科生（大二至大三暑假或大三学期中）提前进组科研，感兴趣同学请选修智科院机器人系列课程（机器人导论、机器人进阶、强化学习）并与我联系。更低年级学生暂没有充足人力培养，推荐先选修相关课程（可以邮件找我咨询）。
 
